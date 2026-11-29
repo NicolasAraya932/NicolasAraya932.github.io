@@ -68,7 +68,7 @@
     "Grade 7.0 / 7.0": "Nota 7,0 / 7,0",
     "Highest distinction": "Distinción máxima",
     "Advisor: Rodrigo Verschae": "Profesor guía: Rodrigo Verschae",
-    "Funded by FIC O'Higgins, UOH and ANID": "Financiada por FIC O'Higgins, UOH y ANID",
+    "Funded by FIC O'Higgins and UOH": "Financiada por FIC O'Higgins y UOH",
     "Your browser cannot play this video.": "Tu navegador no puede reproducir este video.",
     "The first half of the thesis in 20 seconds: from photos of a real tree to individual cherries, separated in 3D.": "La primera mitad de la tesis en 20 segundos: de fotos de un árbol real a cerezas individuales, separadas en 3D.",
     "The problem": "El problema",
