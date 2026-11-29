@@ -30,6 +30,7 @@
       <a href="#teaching">Teaching</a>
       <a href="#building">Building</a>
       <a href="#ai">AI</a>
+      <a href="gallery.html">Gallery</a>
       <a class="nav-cta" href="#contact">Contact</a>
       <button id="lang-toggle" class="lang-btn" type="button" lang="es" aria-label="Ver este sitio en español">ES</button>
     </div>
@@ -47,6 +48,7 @@
     <div class="btn-row">
       <a class="btn btn-primary" href="#contact">Get in touch</a>
       <a class="btn" href="#thesis">See my thesis</a>
+      <a class="btn" href="assets/cv/CV_NicolasAraya_EN.pdf" data-href-es="assets/cv/CV_NicolasAraya_ES.pdf">Download CV</a>
     </div>
     <div class="facts">
       <div class="fact"><strong>7.0 / 7.0</strong><span>M.Sc. thesis, highest distinction</span></div>
@@ -91,6 +93,22 @@
         <a href="#thesis"><strong>See where it led: the thesis</strong></a>
       </div>
     </article>
+
+    <div class="talk">
+      <div class="talk-video">
+        <video controls playsinline preload="none" poster="assets/img/lacoro_talk_poster.jpg" width="480" height="864">
+          <source src="assets/video/lacoro-2024-talk.mp4" type="video/mp4">
+          Your browser cannot play this video.
+        </video>
+      </div>
+      <div class="talk-body">
+        <span class="mono">LACORO 2024 · 6 min · Filmed from the audience</span>
+        <h3>Watch the talk</h3>
+        <p class="body-2">The presentation that won first place. It covers Cherry NeRF, which rebuilds a cherry tree in 3D from video, and Cherry DeepSDF, which completes the shape of each fruit from a partial view.</p>
+        <p class="body-2">The idea then became a research proposal for a master's course: why yield estimation in cherry orchards matters, related work on NeRF, semantic radiance fields and region proposal networks, the method, and a plan to check it was viable.</p>
+        <a href="assets/teaching/nerf-semantic-rois-fruit-detection.pdf"><strong>Proposal slides: NeRF-Driven, Semantics-Based RoIs for 3D Fruit Detection (PDF)</strong></a>
+      </div>
+    </div>
 
     <div class="grid-300">
       <article class="card">
@@ -367,6 +385,24 @@
         <li><span class="role">Workshop tutor, 3D reconstruction</span><span class="where">LACORO · 2025</span></li>
         <li><span class="role">Secretary, IEEE Student Branch</span><span class="where">UOH · 2026 – present</span></li>
       </ul>
+      <div class="materials">
+        <h3>Slides I wrote as a TA</h3>
+        <span class="course">Systems Programming · C on Linux · UOH 2023</span>
+        <ul class="mat-list">
+          <li><a href="assets/teaching/pss-02-strings-pointers.pdf">02 · Strings and pointers</a></li>
+          <li><a href="assets/teaching/pss-03-strings.pdf">03 · Pointer exercises</a></li>
+          <li><a href="assets/teaching/pss-04-files.pdf">04 · Files in C</a></li>
+          <li><a href="assets/teaching/pss-05-threads.pdf">05 · Threads</a></li>
+          <li><a href="assets/teaching/pss-06-valgrind.pdf">06 · Memory bugs with Valgrind</a></li>
+          <li><a href="assets/teaching/pss-07-semaphores.pdf">07 · Semaphores</a></li>
+          <li><a href="assets/teaching/pss-09-unix-io.pdf">09 · Unix file I/O</a></li>
+        </ul>
+        <span class="course">Robotics · UOH 2025</span>
+        <ul class="mat-list">
+          <li><a href="assets/teaching/robotics-path-planning-pid.pdf">Path planning and PID control</a></li>
+        </ul>
+        <p class="note">PDF slides, in Spanish.</p>
+      </div>
     </div>
     <div class="teach-photos">
       <img class="wide" src="assets/img/students_group.jpg" alt="Group of students holding certificates" loading="lazy">
@@ -443,6 +479,28 @@
   </div>
 </section>
 
+<!-- GALLERY TEASER: the full gallery lives on gallery.html -->
+<section id="gallery" class="wrap section">
+  <div class="split-head">
+    <div>
+      <p class="eyebrow">Gallery</p>
+      <h2 class="h2">The work behind the work</h2>
+    </div>
+    <p>Orchards, robots, labs, conferences and a winter in Hannover. More than 60 photos, sorted by topic.</p>
+  </div>
+  <div class="g-teaser">
+    <a href="gallery.html#field"><img src="assets/gallery/thumb/orchard-capture.jpg" alt="Photographing a cherry tree for the thesis dataset" loading="lazy"></a>
+    <a href="gallery.html#field"><img src="assets/gallery/thumb/warthog-orchard.jpg" alt="The Warthog robot in a cherry orchard" loading="lazy"></a>
+    <a href="gallery.html#lab"><img src="assets/gallery/thumb/l3s-manipulator.jpg" alt="Mobile manipulator at the L3S lab, Hannover" loading="lazy"></a>
+    <a href="gallery.html#research"><img src="assets/gallery/thumb/tree-cameras.jpg" alt="Cherry tree rebuilt in 3D, with every camera pose" loading="lazy"></a>
+    <a href="gallery.html#events"><img src="assets/gallery/thumb/icra-2025.jpg" alt="IEEE RAS ICRA 2025 LA@Chile Satellite" loading="lazy"></a>
+    <a href="gallery.html#travel"><img src="assets/gallery/thumb/herrenhausen.jpg" alt="Herrenhausen Gardens under snow" loading="lazy"></a>
+  </div>
+  <div class="btn-row">
+    <a class="btn btn-primary" href="gallery.html">Open the gallery</a>
+  </div>
+</section>
+
 <!-- TIMELINE -->
 <section class="band" aria-labelledby="path">
   <div class="wrap section" style="padding-block: 72px; gap: 32px;">
@@ -470,9 +528,21 @@
     <p class="lead" style="font-size: 17px;">I have built and deployed full-stack web platforms, run their servers and databases, written computer vision pipelines, worked with field robots and published research. Software, infrastructure, data or robotics: I pick up new stacks fast.</p>
     <p class="small">Based in Machalí, Chile. Open to remote work and relocation. Spanish (native), English (B2).</p>
     <div class="btn-row">
-      <a class="btn btn-primary" href="mailto:nicolas.araya@ieee.org">nicolas.araya@ieee.org</a>
+      <a class="btn btn-primary" href="mailto:nicoarayapcap@gmail.com">nicoarayapcap@gmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/nicolasmarayap/" rel="noreferrer">LinkedIn</a>
       <a class="btn" href="https://github.com/NicolasAraya932" rel="noreferrer">GitHub</a>
+    </div>
+    <div class="btn-row">
+      <a class="btn" href="assets/cv/CV_NicolasAraya_EN.pdf">CV in English (PDF)</a>
+      <a class="btn" href="assets/cv/CV_NicolasAraya_ES.pdf" lang="es">CV en español (PDF)</a>
+    </div>
+    <div class="vcard">
+      <img src="assets/contact/vcard-qr.svg" alt="QR code that adds my contact details to your phone" width="132" height="132">
+      <div class="vcard-text">
+        <strong>Save my contact</strong>
+        <p class="small">Scan the code with your phone's camera, or download the contact card.</p>
+        <a class="btn" href="assets/contact/nicolas-araya.vcf" download="Nicolas-Araya.vcf">Download contact (.vcf)</a>
+      </div>
     </div>
   </div>
 </section>

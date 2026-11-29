@@ -235,7 +235,113 @@
     "Nicolás with his thesis committee at the Universidad de O'Higgins": "Nicolás con su comisión de tesis en la Universidad de O'Higgins",
     "Looking for my next engineering role, in industry or in research.": "Busco mi próximo desafío en ingeniería, en la industria o en investigación.",
     "I have built and deployed full-stack web platforms, run their servers and databases, written computer vision pipelines, worked with field robots and published research. Software, infrastructure, data or robotics: I pick up new stacks fast.": "He construido y desplegado plataformas web full-stack, administrado sus servidores y bases de datos, escrito pipelines de visión por computador, trabajado con robots de campo y publicado investigación. Software, infraestructura, datos o robótica: aprendo stacks nuevos rápido.",
-    "Based in Machalí, Chile. Open to remote work and relocation. Spanish (native), English (B2).": "Vivo en Machalí, Chile. Abierto a trabajo remoto y a cambiarme de ciudad o país. Español (nativo), inglés (B2)."
+    "Based in Machalí, Chile. Open to remote work and relocation. Spanish (native), English (B2).": "Vivo en Machalí, Chile. Abierto a trabajo remoto y a cambiarme de ciudad o país. Español (nativo), inglés (B2).",
+    "CV in English (PDF)": "CV en inglés (PDF)",
+    "Save my contact": "Guarda mi contacto",
+    "Scan the code with your phone's camera, or download the contact card.": "Escanea el código con la cámara de tu teléfono o descarga la tarjeta de contacto.",
+    "Download contact (.vcf)": "Descargar contacto (.vcf)",
+    "QR code that adds my contact details to your phone": "Código QR que agrega mis datos de contacto a tu teléfono",
+    "Download CV": "Descargar CV",
+
+    // LACORO talk
+    "LACORO 2024 · 6 min · Filmed from the audience": "LACORO 2024 · 6 min · Grabada desde el público",
+    "Watch the talk": "Mira la charla",
+    "The presentation that won first place. It covers Cherry NeRF, which rebuilds a cherry tree in 3D from video, and Cherry DeepSDF, which completes the shape of each fruit from a partial view.": "La presentación que ganó el primer lugar. Muestra Cherry NeRF, que reconstruye un cerezo en 3D a partir de video, y Cherry DeepSDF, que completa la forma de cada fruta a partir de una vista parcial.",
+    "The idea then became a research proposal for a master's course: why yield estimation in cherry orchards matters, related work on NeRF, semantic radiance fields and region proposal networks, the method, and a plan to check it was viable.": "Luego la idea se convirtió en una propuesta de investigación para un curso del magíster: por qué importa estimar la producción en huertos de cerezos, el trabajo relacionado sobre NeRF, campos de radiancia semánticos y redes de propuesta de regiones, el método y un plan para comprobar su viabilidad.",
+    "Proposal slides: NeRF-Driven, Semantics-Based RoIs for 3D Fruit Detection (PDF)": "Diapositivas de la propuesta: NeRF-Driven, Semantics-Based RoIs for 3D Fruit Detection (PDF, en inglés)",
+
+    // Teaching materials
+    "Slides I wrote as a TA": "Material que preparé como ayudante",
+    "Systems Programming · C on Linux · UOH 2023": "Programación de Software de Sistemas · C en Linux · UOH 2023",
+    "02 · Strings and pointers": "02 · Strings y punteros",
+    "03 · Pointer exercises": "03 · Ejercicios con punteros",
+    "04 · Files in C": "04 · Archivos en C",
+    "05 · Threads": "05 · Threads",
+    "06 · Memory bugs with Valgrind": "06 · Errores de memoria con Valgrind",
+    "07 · Semaphores": "07 · Semáforos",
+    "09 · Unix file I/O": "09 · Entrada/salida de archivos en Unix",
+    "Robotics · UOH 2025": "Robótica · UOH 2025",
+    "Path planning and PID control": "Planificación de rutas y control PID",
+    "PDF slides, in Spanish.": "Diapositivas en PDF, en español.",
+
+    // Gallery (home teaser + gallery page)
+    "Gallery": "Galería",
+    "The work behind the work": "El trabajo detrás del trabajo",
+    "Orchards, robots, labs, conferences and a winter in Hannover. More than 60 photos, sorted by topic.": "Huertos, robots, laboratorios, congresos y un invierno en Hannover. Más de 60 fotos, ordenadas por tema.",
+    "Open the gallery": "Abrir la galería",
+    "Portfolio": "Portafolio",
+    "Filter photos by topic": "Filtrar fotos por tema",
+    "All": "Todas",
+    "Robots & hardware": "Robots y hardware",
+    "Events & teaching": "Eventos y docencia",
+    "Photo viewer": "Visor de fotos",
+    "Previous photo": "Foto anterior",
+    "Next photo": "Foto siguiente",
+    "Close": "Cerrar",
+    // Gallery captions
+    "Photographing a cherry tree for the thesis dataset": "Fotografiando un cerezo para el dataset de la tesis",
+    "The Warthog robot in a cherry orchard": "El robot Warthog en un huerto de cerezos",
+    "Setting up the Warthog between orchard rows": "Preparando el Warthog entre las hileras del huerto",
+    "Warthog and drone test on campus": "Prueba del Warthog y un dron en el campus",
+    "Field test with the Warthog, UOH": "Prueba en terreno con el Warthog, UOH",
+    "Installing a GNSS station on a rooftop": "Instalando una estación GNSS en una azotea",
+    "Mounting a solar-powered station on a mast": "Montando una estación solar en un mástil",
+    "Solar-powered station, finished": "Estación solar, terminada",
+    "A solar-powered mast on the coast": "Un mástil solar en la costa",
+    "Inside a field station: battery and charge controller": "Dentro de una estación de campo: batería y controlador de carga",
+    "LoRaWAN gateway installation with the team": "Instalación de un gateway LoRaWAN con el equipo",
+    "Fieldwork in a cherry orchard": "Trabajo en terreno en un huerto de cerezos",
+    "Capturing images under the canopy": "Capturando imágenes bajo el follaje",
+    "A fruit-growth sensor on a cherry cluster": "Un sensor de crecimiento de fruta en un racimo de cerezas",
+    "Monitoring cherries as they ripen": "Monitoreando las cerezas mientras maduran",
+    "A tagged cherry for growth measurements": "Una cereza marcada para medir su crecimiento",
+    "Labelled fruit on a cherry tree": "Fruta etiquetada en un cerezo",
+    "Walking an orchard row": "Recorriendo una hilera del huerto",
+    "Cherry blossom in the orchard": "Cerezos en flor en el huerto",
+    "Field robots and the team: farm-ng Amiga and Warthog": "Robots de campo y el equipo: farm-ng Amiga y Warthog",
+    "Two field robots, one afternoon": "Dos robots de campo, una tarde",
+    "Driving the farm-ng Amiga": "Manejando el farm-ng Amiga",
+    "Lab day with the Warthog": "Día de laboratorio con el Warthog",
+    "Mobile manipulator at the L3S lab, Hannover": "Manipulador móvil en el laboratorio L3S, Hannover",
+    "Robot arm at the L3S lab, Hannover": "Brazo robótico en el laboratorio L3S, Hannover",
+    "Robot-arm demo, AgroTech O'Higgins": "Demostración con brazo robótico, AgroTech O'Higgins",
+    "A small humanoid robot in the lab": "Un pequeño robot humanoide en el laboratorio",
+    "Inside a LoRaWAN sensor": "Por dentro de un sensor LoRaWAN",
+    "Assembling a GNSS receiver enclosure": "Armando la caja de un receptor GNSS",
+    "Raspberry Pi units ready for deployment": "Raspberry Pi listas para instalar",
+    "Multispectral camera kit": "Kit de cámara multiespectral",
+    "A new lens for the camera rig": "Un lente nuevo para el montaje de cámaras",
+    "Cherry tree rebuilt in 3D, with every camera pose": "Cerezo reconstruido en 3D, con cada pose de cámara",
+    "Fruit detected and labelled inside a 3D tree": "Fruta detectada y etiquetada dentro de un árbol 3D",
+    "A synthetic tree and its fruit, separated": "Un árbol sintético y su fruta, separados",
+    "Candidate regions around clusters of fruit": "Regiones candidatas alrededor de racimos de fruta",
+    "Bounding regions, one per cluster": "Regiones acotadas, una por racimo",
+    "Two touching cherries, each in its own box": "Dos cerezas que se tocan, cada una en su propia caja",
+    "A single cherry recovered in 3D": "Una sola cereza recuperada en 3D",
+    "Sampling the radiance field inside a region": "Muestreando el campo de radiancia dentro de una región",
+    "Semantic point cloud of the fruit": "Nube de puntos semántica de la fruta",
+    "From an enclosing sphere to a bounded box": "De una esfera envolvente a una caja acotada",
+    "A reconstructed scene, voxelised": "Una escena reconstruida, voxelizada",
+    "Depth of the reconstructed scene": "Profundidad de la escena reconstruida",
+    "Simulated orchard: robot and camera rays": "Huerto simulado: robot y rayos de cámara",
+    "Thesis defense, 26 October 2026": "Defensa de tesis, 26 de octubre de 2026",
+    "IEEE RAS ICRA 2025 LA@Chile Satellite": "IEEE RAS ICRA 2025 LA@Chile Satellite",
+    "ICRA 2025 LA@Chile, Escuela de Ingeniería, Santiago": "ICRA 2025 LA@Chile, Escuela de Ingeniería, Santiago",
+    "The team and a Pepper robot": "El equipo y un robot Pepper",
+    "Seminario Smart City, Rancagua 2025": "Seminario Smart City, Rancagua 2025",
+    "Showing the Warthog at Smart City 2025": "Mostrando el Warthog en Smart City 2025",
+    "RISLab team at Smart City 2025": "Equipo RISLab en Smart City 2025",
+    "Seminario Smart City, Teatro Regional, Rancagua": "Seminario Smart City, Teatro Regional, Rancagua",
+    "AgroTech O'Higgins, 2026": "AgroTech O'Higgins, 2026",
+    "Mentors presenting, Fundación Mustakis": "Mentores presentando, Fundación Mustakis",
+    "Mentoring day, Fundación Mustakis": "Jornada de mentoría, Fundación Mustakis",
+    "With the team at FIRVI, Valparaíso 2025": "Con el equipo en FIRVI, Valparaíso 2025",
+    "First place, FIRVI 2025": "Primer lugar, FIRVI 2025",
+    "Valparaíso, November 2025": "Valparaíso, noviembre de 2025",
+    "New Town Hall, Hannover": "Nuevo Ayuntamiento, Hannover",
+    "February in Hannover": "Febrero en Hannover",
+    "Herrenhausen Gardens under snow": "Jardines de Herrenhausen bajo la nieve",
+    "Model of Hannover in 1939, New Town Hall": "Maqueta de Hannover en 1939, Nuevo Ayuntamiento",
   };
 
   var ATTRS = ["alt", "aria-label"];
@@ -270,8 +376,14 @@
       t[0].nodeValue = lead + ES[norm(orig)] + trail;
     });
     attrNodes.forEach(function (a) { a[0].setAttribute(a[1], es ? ES[norm(a[2])] : a[2]); });
+    // Links with a Spanish version (e.g. the CV) swap their target.
+    document.querySelectorAll("[data-href-es]").forEach(function (el) {
+      if (!el.hasAttribute("data-href-en")) el.setAttribute("data-href-en", el.getAttribute("href"));
+      el.setAttribute("href", el.getAttribute(es ? "data-href-es" : "data-href-en"));
+    });
+    var esTitle = document.documentElement.getAttribute("data-title-es") || "Nicolás Araya · Software, Visión por Computador y Robótica";
     document.documentElement.lang = es ? "es" : "en";
-    document.title = es ? "Nicolás Araya · Software, Visión por Computador y Robótica" : originalTitle;
+    document.title = es ? esTitle : originalTitle;
     var btn = document.getElementById("lang-toggle");
     if (btn) {
       btn.textContent = es ? "EN" : "ES";
