@@ -356,3 +356,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .g-grid { columns: 2 150px; column-gap: 8px; }
   .g-item { margin-bottom: 8px; }
 }
+
+/* Skills (same tiers as the CV) */
+.skills { padding-bottom: 80px; display: flex; flex-direction: column; gap: 24px; }
+.skills > h2 { font-size: 22px; }
+.skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.skill-group { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.skill-group h3 { font-size: 18px; }
+.skill-group .stack li { background: var(--bg); }
+.also { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
